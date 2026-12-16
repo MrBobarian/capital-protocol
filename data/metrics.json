@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-16T07:59:38Z",
+  "generated_at": "2026-12-16T23:25:29Z",
   "data_date": "2026-12-16",
   "pipeline": {
     "available": true,
     "run_mode": "daily",
-    "last_run_at": "2026-12-16T07:59:38Z",
+    "last_run_at": "2026-12-16T23:25:29Z",
     "data_date": "2026-12-16"
   },
   "sentiment": {
-    "soxx_put_call_ratio": 1.6597,
+    "soxx_put_call_ratio": 0.349,
     "soxx_put_call_ratio_note": "Above 1.2: elevated hedging/fear. Below 0.6: complacency. Range 0.6\u20131.2: neutral positioning.",
     "soxx_short_interest_ratio": 0.4017,
     "soxx_short_interest_ratio_note": "Above 0.55: elevated short positioning. Below 0.40: consensus long. Range 0.40\u20130.55: neutral.",
@@ -47,7 +47,7 @@
       "score": 6,
       "label": "Extreme Fear",
       "score_7d_avg": 5.9,
-      "fetched_at": "2026-12-16T07:59:38Z"
+      "fetched_at": "2026-12-16T23:25:29Z"
     }
   },
   "valuation": {
@@ -5771,7 +5771,7 @@
       "price": null,
       "source": "FRED:DTWEXBGS",
       "note": "populated from fred_macro.dollar_gold",
-      "fetched_at": "2026-12-16T07:53:18Z"
+      "fetched_at": "2026-12-16T23:19:08Z"
     },
     "BTC": {
       "price": 44237.8,
@@ -7301,7 +7301,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:53:18Z"
+      "fetched_at": "2026-12-16T23:19:08Z"
     },
     "ETH": {
       "price": 1379.04,
@@ -8831,7 +8831,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:53:33Z"
+      "fetched_at": "2026-12-16T23:19:23Z"
     },
     "NVDA": {
       "price": 119.22,
@@ -9889,7 +9889,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:53:48Z"
+      "fetched_at": "2026-12-16T23:19:39Z"
     },
     "MSTR": {
       "price": 56.76,
@@ -10947,7 +10947,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:54:04Z"
+      "fetched_at": "2026-12-16T23:19:54Z"
     },
     "SOXX": {
       "price": 128.4,
@@ -12005,7 +12005,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:54:19Z"
+      "fetched_at": "2026-12-16T23:20:09Z"
     },
     "SPY": {
       "price": 688.57,
@@ -13063,7 +13063,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:54:34Z"
+      "fetched_at": "2026-12-16T23:20:24Z"
     },
     "QQQ": {
       "price": 626.53,
@@ -14121,7 +14121,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:54:49Z"
+      "fetched_at": "2026-12-16T23:20:40Z"
     },
     "GLD": {
       "price": 339.13,
@@ -15179,7 +15179,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:55:05Z"
+      "fetched_at": "2026-12-16T23:20:55Z"
     },
     "ETN": {
       "price": 306.34,
@@ -16237,7 +16237,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:55:20Z"
+      "fetched_at": "2026-12-16T23:21:10Z"
     },
     "VRT": {
       "price": 168.22,
@@ -17295,7 +17295,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:55:35Z"
+      "fetched_at": "2026-12-16T23:21:25Z"
     },
     "GEV": {
       "price": 706.16,
@@ -18353,7 +18353,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:55:50Z"
+      "fetched_at": "2026-12-16T23:21:41Z"
     },
     "CEG": {
       "price": 242.28,
@@ -19411,7 +19411,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:56:05Z"
+      "fetched_at": "2026-12-16T23:21:56Z"
     },
     "ROBO": {
       "price": 65.66,
@@ -20469,7 +20469,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:56:21Z"
+      "fetched_at": "2026-12-16T23:22:11Z"
     },
     "COIN": {
       "price": 90.3,
@@ -21527,7 +21527,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:56:36Z"
+      "fetched_at": "2026-12-16T23:22:26Z"
     },
     "IONQ": {
       "price": 29.76,
@@ -22585,7 +22585,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:56:51Z"
+      "fetched_at": "2026-12-16T23:22:42Z"
     },
     "QBTS": {
       "price": 8.77,
@@ -23643,7 +23643,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:57:06Z"
+      "fetched_at": "2026-12-16T23:22:57Z"
     },
     "RGTI": {
       "price": 10.69,
@@ -24701,7 +24701,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:57:22Z"
+      "fetched_at": "2026-12-16T23:23:12Z"
     },
     "QTUM": {
       "price": 121.4,
@@ -25759,7 +25759,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:57:37Z"
+      "fetched_at": "2026-12-16T23:23:27Z"
     },
     "RKLB": {
       "price": 57.02,
@@ -26817,7 +26817,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:57:52Z"
+      "fetched_at": "2026-12-16T23:23:43Z"
     },
     "ASTS": {
       "price": 22.98,
@@ -27875,7 +27875,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:58:07Z"
+      "fetched_at": "2026-12-16T23:23:58Z"
     },
     "UFO": {
       "price": 39.13,
@@ -28933,7 +28933,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:58:22Z"
+      "fetched_at": "2026-12-16T23:24:13Z"
     },
     "KTOS": {
       "price": 32.49,
@@ -29991,7 +29991,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:58:37Z"
+      "fetched_at": "2026-12-16T23:24:28Z"
     },
     "AXON": {
       "price": 391.94,
@@ -31049,7 +31049,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:58:53Z"
+      "fetched_at": "2026-12-16T23:24:44Z"
     },
     "ITA": {
       "price": 71.21,
@@ -32107,7 +32107,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:59:08Z"
+      "fetched_at": "2026-12-16T23:24:59Z"
     },
     "XAR": {
       "price": 226.98,
@@ -33165,7 +33165,7 @@
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-16T07:59:23Z"
+      "fetched_at": "2026-12-16T23:25:14Z"
     }
   },
   "dashboard": {
@@ -33175,8 +33175,8 @@
         "label": "SOXX Breadth",
         "value": 3.5714,
         "value_fmt": "3.6%",
-        "delta": -14.2857,
-        "delta_fmt": "-14.3%",
+        "delta": -7.1429,
+        "delta_fmt": "-7.1%",
         "trend": "bearish",
         "color": "red",
         "note": "% of SOXX constituents above 200d MA"
@@ -33250,12 +33250,12 @@
       {
         "id": "soxx_pcr",
         "label": "SOXX Put/Call",
-        "value": 1.6597,
-        "value_fmt": "1.7",
-        "delta": null,
-        "delta_fmt": "\u2014",
-        "trend": "flat",
-        "color": "red",
+        "value": 0.349,
+        "value_fmt": "0.3",
+        "delta": -1.7643,
+        "delta_fmt": "-1.8",
+        "trend": "bearish",
+        "color": "amber",
         "note": ">1.2 fear | <0.6 complacency"
       }
     ],
@@ -33277,9 +33277,9 @@
     "layer_sentiment": {
       "L1": {
         "name": "Semis & AI Silicon",
-        "signal": "bearish",
-        "score": 34.5238,
-        "key_metric": "Breadth 4%, PCR 1.66",
+        "signal": "bullish",
+        "score": 60.1016,
+        "key_metric": "Breadth 4%, PCR 0.35",
         "assets": [
           "SOXX",
           "NVDA",
@@ -33351,6 +33351,6 @@
         ]
       }
     },
-    "computed_at": "2026-12-16T07:59:38Z"
+    "computed_at": "2026-12-16T23:25:29Z"
   }
 }
