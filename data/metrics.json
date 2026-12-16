@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-15T13:09:44Z",
-  "data_date": "2026-12-15",
+  "generated_at": "2026-12-16T07:59:38Z",
+  "data_date": "2026-12-16",
   "pipeline": {
     "available": true,
     "run_mode": "daily",
-    "last_run_at": "2026-12-15T13:09:44Z",
-    "data_date": "2026-12-15"
+    "last_run_at": "2026-12-16T07:59:38Z",
+    "data_date": "2026-12-16"
   },
   "sentiment": {
-    "soxx_put_call_ratio": null,
-    "soxx_put_call_ratio_note": null,
-    "soxx_short_interest_ratio": 0.4016,
+    "soxx_put_call_ratio": 1.6597,
+    "soxx_put_call_ratio_note": "Above 1.2: elevated hedging/fear. Below 0.6: complacency. Range 0.6\u20131.2: neutral positioning.",
+    "soxx_short_interest_ratio": 0.4017,
     "soxx_short_interest_ratio_note": "Above 0.55: elevated short positioning. Below 0.40: consensus long. Range 0.40\u20130.55: neutral.",
     "bofams_survey_month": null,
     "bofams_tech_allocation": null,
     "bofams_semis_allocation": null,
     "technicals": {
       "available": true,
-      "soxx_rsi_14": 42.24,
+      "soxx_rsi_14": 41.69,
       "soxx_rsi_signal": "neutral",
-      "soxx_macd": -5.6281,
-      "soxx_macd_signal_line": -6.0247,
-      "soxx_macd_histogram": 0.3966,
+      "soxx_macd": -5.71,
+      "soxx_macd_signal_line": -5.9618,
+      "soxx_macd_histogram": 0.2518,
       "soxx_macd_crossover": "bullish",
-      "soxx_bb_upper": 148.58,
-      "soxx_bb_middle": 135.79,
-      "soxx_bb_lower": 123.0,
-      "soxx_bb_pct_b": 0.2486,
+      "soxx_bb_upper": 148.08,
+      "soxx_bb_middle": 135.15,
+      "soxx_bb_lower": 122.22,
+      "soxx_bb_pct_b": 0.239,
       "soxx_bb_squeeze": false,
       "constituent_rsi": {
-        "NVDA": 31.08,
-        "AVGO": 56.41,
-        "AMD": 41.7,
-        "QCOM": 38.74,
-        "INTC": 37.95
+        "NVDA": 29.42,
+        "AVGO": 56.96,
+        "AMD": 43.03,
+        "QCOM": 37.45,
+        "INTC": 37.42
       },
-      "constituent_rsi_avg": 41.17,
+      "constituent_rsi_avg": 40.86,
       "constituent_overbought_count": 0,
-      "constituent_oversold_count": 0,
+      "constituent_oversold_count": 1,
       "momentum_composite": "neutral",
-      "technicals_date": "2026-12-15",
+      "technicals_date": "2026-12-16",
       "source": "Massive/Polygon daily bars \u2014 SOXX: RSI(14), MACD(12,26,9), Bollinger Bands(20,2); constituents RSI(14): NVDA, AVGO, AMD, QCOM, INTC. Indicators computed locally with pandas."
     },
     "fear_greed": {
       "available": true,
-      "score": 5,
+      "score": 6,
       "label": "Extreme Fear",
-      "score_7d_avg": 5.7,
-      "fetched_at": "2026-12-15T13:09:44Z"
+      "score_7d_avg": 5.9,
+      "fetched_at": "2026-12-16T07:59:38Z"
     }
   },
   "valuation": {
@@ -69,170 +69,170 @@
       {
         "ticker": "ACLS",
         "above_200ma": false,
-        "close": 98.255,
-        "ma200": 125.1854
+        "close": 95.1,
+        "ma200": 125.228
       },
       {
         "ticker": "ADI",
         "above_200ma": false,
-        "close": 326.83,
-        "ma200": 378.2887
+        "close": 323.19,
+        "ma200": 378.1426
       },
       {
         "ticker": "AMAT",
         "above_200ma": false,
-        "close": 297.27,
-        "ma200": 444.4662
+        "close": 290.13,
+        "ma200": 444.056
       },
       {
         "ticker": "AMD",
         "above_200ma": false,
-        "close": 408.5,
-        "ma200": 446.8513
+        "close": 415.79,
+        "ma200": 447.9372
       },
       {
         "ticker": "ASML",
         "above_200ma": false,
-        "close": 1271.57,
-        "ma200": 1591.7915
+        "close": 1271.99,
+        "ma200": 1591.0337
       },
       {
         "ticker": "AVGO",
         "above_200ma": false,
-        "close": 348.12,
-        "ma200": 367.2043
+        "close": 349.95,
+        "ma200": 367.36
       },
       {
         "ticker": "CRUS",
         "above_200ma": false,
-        "close": 106.41,
-        "ma200": 135.5343
+        "close": 105.21,
+        "ma200": 135.3452
       },
       {
         "ticker": "DIOD",
         "above_200ma": false,
-        "close": 75.35,
-        "ma200": 90.6676
+        "close": 75.83,
+        "ma200": 90.6863
       },
       {
         "ticker": "ENPH",
         "above_200ma": false,
-        "close": 19.99,
-        "ma200": 38.0511
+        "close": 19.69,
+        "ma200": 37.926
       },
       {
         "ticker": "FORM",
         "above_200ma": false,
-        "close": 72.98,
-        "ma200": 113.3598
+        "close": 73.16,
+        "ma200": 113.2271
       },
       {
         "ticker": "INTC",
         "above_200ma": false,
-        "close": 51.86,
-        "ma200": 88.3583
+        "close": 51.32,
+        "ma200": 88.3874
       },
       {
         "ticker": "KLAC",
         "above_200ma": false,
-        "close": 135.3,
-        "ma200": 181.4432
+        "close": 132.71,
+        "ma200": 181.3392
       },
       {
         "ticker": "LRCX",
         "above_200ma": false,
-        "close": 174.49,
-        "ma200": 280.0778
+        "close": 171.27,
+        "ma200": 279.7792
       },
       {
         "ticker": "MCHP",
         "above_200ma": false,
-        "close": 56.66,
-        "ma200": 77.4943
+        "close": 56.76,
+        "ma200": 77.4065
       },
       {
         "ticker": "MPWR",
         "above_200ma": false,
-        "close": 1288.3,
-        "ma200": 1341.4282
+        "close": 1280.33,
+        "ma200": 1342.1169
       },
       {
         "ticker": "MRVL",
         "above_200ma": false,
-        "close": 147.51,
-        "ma200": 193.6177
+        "close": 149.16,
+        "ma200": 193.9592
       },
       {
         "ticker": "MU",
         "above_200ma": false,
-        "close": 739.65,
-        "ma200": 794.3145
+        "close": 743.26,
+        "ma200": 795.9675
       },
       {
         "ticker": "NVDA",
         "above_200ma": false,
-        "close": 123.62,
-        "ma200": 199.9669
+        "close": 119.22,
+        "ma200": 199.6507
       },
       {
         "ticker": "NXPI",
         "above_200ma": false,
-        "close": 240.55,
-        "ma200": 250.1079
+        "close": 241.66,
+        "ma200": 250.1924
       },
       {
         "ticker": "ON",
         "above_200ma": false,
-        "close": 61.0,
-        "ma200": 82.6316
+        "close": 60.61,
+        "ma200": 82.6023
       },
       {
         "ticker": "ONTO",
         "above_200ma": false,
-        "close": 165.67,
-        "ma200": 257.2009
+        "close": 165.15,
+        "ma200": 256.9364
       },
       {
         "ticker": "POWI",
         "above_200ma": false,
-        "close": 40.33,
-        "ma200": 58.3579
+        "close": 40.12,
+        "ma200": 58.3073
       },
       {
         "ticker": "QCOM",
         "above_200ma": false,
-        "close": 148.35,
-        "ma200": 172.158
+        "close": 145.98,
+        "ma200": 172.1828
       },
       {
         "ticker": "SITM",
         "above_200ma": false,
-        "close": 141.07,
-        "ma200": 184.2043
+        "close": 139.23,
+        "ma200": 184.1658
       },
       {
         "ticker": "SMCI",
         "above_200ma": false,
-        "close": 21.2,
-        "ma200": 31.7477
+        "close": 21.09,
+        "ma200": 31.694
       },
       {
         "ticker": "SWKS",
         "above_200ma": true,
-        "close": 77.1,
-        "ma200": 71.016
+        "close": 76.43,
+        "ma200": 71.1035
       },
       {
         "ticker": "TXN",
         "above_200ma": false,
-        "close": 261.85,
-        "ma200": 270.8186
+        "close": 259.04,
+        "ma200": 271.0647
       },
       {
         "ticker": "WOLF",
         "above_200ma": false,
-        "close": 18.04,
-        "ma200": 30.8145
+        "close": 20.4,
+        "ma200": 30.8105
       }
     ],
     "soxx_breadth_source": "Massive API (/v2/aggs daily bars)"
@@ -5771,18 +5771,14 @@
       "price": null,
       "source": "FRED:DTWEXBGS",
       "note": "populated from fred_macro.dollar_gold",
-      "fetched_at": "2026-12-15T13:03:23Z"
+      "fetched_at": "2026-12-16T07:53:18Z"
     },
     "BTC": {
-      "price": 45702.56,
-      "changePct": -3.9224,
+      "price": 44237.8,
+      "changePct": -3.205,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
-        {
-          "d": "2025-11-30",
-          "v": 90369.51
-        },
         {
           "d": "2025-12-01",
           "v": 86282.36
@@ -7298,21 +7294,21 @@
         {
           "d": "2026-12-14",
           "v": 45702.56
+        },
+        {
+          "d": "2026-12-15",
+          "v": 44237.8
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:03:24Z"
+      "fetched_at": "2026-12-16T07:53:18Z"
     },
     "ETH": {
-      "price": 1383.54,
-      "changePct": -5.8214,
+      "price": 1379.04,
+      "changePct": -0.3253,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
-        {
-          "d": "2025-11-30",
-          "v": 2991.9
-        },
         {
           "d": "2025-12-01",
           "v": 2798.3
@@ -8828,16 +8824,20 @@
         {
           "d": "2026-12-14",
           "v": 1383.54
+        },
+        {
+          "d": "2026-12-15",
+          "v": 1379.04
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:03:39Z"
+      "fetched_at": "2026-12-16T07:53:33Z"
     },
     "NVDA": {
-      "price": 123.62,
-      "changePct": -3.0659,
+      "price": 119.22,
+      "changePct": -3.5593,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -9882,16 +9882,20 @@
         {
           "d": "2026-12-14",
           "v": 123.62
+        },
+        {
+          "d": "2026-12-15",
+          "v": 119.22
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:03:54Z"
+      "fetched_at": "2026-12-16T07:53:48Z"
     },
     "MSTR": {
-      "price": 59.05,
-      "changePct": -1.8451,
+      "price": 56.76,
+      "changePct": -3.8781,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -10936,16 +10940,20 @@
         {
           "d": "2026-12-14",
           "v": 59.05
+        },
+        {
+          "d": "2026-12-15",
+          "v": 56.76
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:04:09Z"
+      "fetched_at": "2026-12-16T07:54:04Z"
     },
     "SOXX": {
-      "price": 129.36,
-      "changePct": -3.2822,
+      "price": 128.4,
+      "changePct": -0.7421,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -11990,16 +11998,20 @@
         {
           "d": "2026-12-14",
           "v": 129.36
+        },
+        {
+          "d": "2026-12-15",
+          "v": 128.4
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:04:24Z"
+      "fetched_at": "2026-12-16T07:54:19Z"
     },
     "SPY": {
-      "price": 697.43,
-      "changePct": -1.1144,
+      "price": 688.57,
+      "changePct": -1.2704,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -13044,16 +13056,20 @@
         {
           "d": "2026-12-14",
           "v": 697.43
+        },
+        {
+          "d": "2026-12-15",
+          "v": 688.57
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:04:40Z"
+      "fetched_at": "2026-12-16T07:54:34Z"
     },
     "QQQ": {
-      "price": 631.8,
-      "changePct": -1.3691,
+      "price": 626.53,
+      "changePct": -0.8341,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -14098,16 +14114,20 @@
         {
           "d": "2026-12-14",
           "v": 631.8
+        },
+        {
+          "d": "2026-12-15",
+          "v": 626.53
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:04:55Z"
+      "fetched_at": "2026-12-16T07:54:49Z"
     },
     "GLD": {
-      "price": 335.36,
-      "changePct": -1.5934,
+      "price": 339.13,
+      "changePct": 1.1242,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -15152,16 +15172,20 @@
         {
           "d": "2026-12-14",
           "v": 335.36
+        },
+        {
+          "d": "2026-12-15",
+          "v": 339.13
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:05:10Z"
+      "fetched_at": "2026-12-16T07:55:05Z"
     },
     "ETN": {
-      "price": 317.45,
-      "changePct": -0.9114,
+      "price": 306.34,
+      "changePct": -3.4998,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -16206,16 +16230,20 @@
         {
           "d": "2026-12-14",
           "v": 317.45
+        },
+        {
+          "d": "2026-12-15",
+          "v": 306.34
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:05:25Z"
+      "fetched_at": "2026-12-16T07:55:20Z"
     },
     "VRT": {
-      "price": 170.58,
-      "changePct": -0.9925,
+      "price": 168.22,
+      "changePct": -1.3835,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -17260,16 +17288,20 @@
         {
           "d": "2026-12-14",
           "v": 170.58
+        },
+        {
+          "d": "2026-12-15",
+          "v": 168.22
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:05:40Z"
+      "fetched_at": "2026-12-16T07:55:35Z"
     },
     "GEV": {
-      "price": 703.58,
-      "changePct": 2.7229,
+      "price": 706.16,
+      "changePct": 0.3667,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -18314,16 +18346,20 @@
         {
           "d": "2026-12-14",
           "v": 703.58
+        },
+        {
+          "d": "2026-12-15",
+          "v": 706.16
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:05:56Z"
+      "fetched_at": "2026-12-16T07:55:50Z"
     },
     "CEG": {
-      "price": 235.7,
-      "changePct": 4.3243,
+      "price": 242.28,
+      "changePct": 2.7917,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -19368,16 +19404,20 @@
         {
           "d": "2026-12-14",
           "v": 235.7
+        },
+        {
+          "d": "2026-12-15",
+          "v": 242.28
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:06:11Z"
+      "fetched_at": "2026-12-16T07:56:05Z"
     },
     "ROBO": {
-      "price": 65.94,
-      "changePct": -1.0059,
+      "price": 65.66,
+      "changePct": -0.4246,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -20422,16 +20462,20 @@
         {
           "d": "2026-12-14",
           "v": 65.94
+        },
+        {
+          "d": "2026-12-15",
+          "v": 65.66
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:06:26Z"
+      "fetched_at": "2026-12-16T07:56:21Z"
     },
     "COIN": {
-      "price": 94.69,
-      "changePct": -2.9119,
+      "price": 90.3,
+      "changePct": -4.6362,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -21476,16 +21520,20 @@
         {
           "d": "2026-12-14",
           "v": 94.69
+        },
+        {
+          "d": "2026-12-15",
+          "v": 90.3
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:06:41Z"
+      "fetched_at": "2026-12-16T07:56:36Z"
     },
     "IONQ": {
-      "price": 28.4,
-      "changePct": -2.069,
+      "price": 29.76,
+      "changePct": 4.7887,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -22530,16 +22578,20 @@
         {
           "d": "2026-12-14",
           "v": 28.4
+        },
+        {
+          "d": "2026-12-15",
+          "v": 29.76
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:06:57Z"
+      "fetched_at": "2026-12-16T07:56:51Z"
     },
     "QBTS": {
-      "price": 8.62,
-      "changePct": -0.2315,
+      "price": 8.77,
+      "changePct": 1.7401,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -23584,16 +23636,20 @@
         {
           "d": "2026-12-14",
           "v": 8.62
+        },
+        {
+          "d": "2026-12-15",
+          "v": 8.77
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:07:12Z"
+      "fetched_at": "2026-12-16T07:57:06Z"
     },
     "RGTI": {
-      "price": 9.98,
-      "changePct": -2.8238,
+      "price": 10.69,
+      "changePct": 7.1142,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -24638,16 +24694,20 @@
         {
           "d": "2026-12-14",
           "v": 9.98
+        },
+        {
+          "d": "2026-12-15",
+          "v": 10.69
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:07:27Z"
+      "fetched_at": "2026-12-16T07:57:22Z"
     },
     "QTUM": {
-      "price": 121.01,
-      "changePct": -1.4737,
+      "price": 121.4,
+      "changePct": 0.3223,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -25692,16 +25752,20 @@
         {
           "d": "2026-12-14",
           "v": 121.01
+        },
+        {
+          "d": "2026-12-15",
+          "v": 121.4
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:07:42Z"
+      "fetched_at": "2026-12-16T07:57:37Z"
     },
     "RKLB": {
-      "price": 56.92,
-      "changePct": 1.9341,
+      "price": 57.02,
+      "changePct": 0.1757,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -26746,16 +26810,20 @@
         {
           "d": "2026-12-14",
           "v": 56.92
+        },
+        {
+          "d": "2026-12-15",
+          "v": 57.02
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:07:57Z"
+      "fetched_at": "2026-12-16T07:57:52Z"
     },
     "ASTS": {
-      "price": 23.43,
-      "changePct": -2.0075,
+      "price": 22.98,
+      "changePct": -1.9206,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -27800,16 +27868,20 @@
         {
           "d": "2026-12-14",
           "v": 23.43
+        },
+        {
+          "d": "2026-12-15",
+          "v": 22.98
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:08:13Z"
+      "fetched_at": "2026-12-16T07:58:07Z"
     },
     "UFO": {
-      "price": 39.17,
-      "changePct": -0.2038,
+      "price": 39.13,
+      "changePct": -0.1021,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -28854,16 +28926,20 @@
         {
           "d": "2026-12-14",
           "v": 39.17
+        },
+        {
+          "d": "2026-12-15",
+          "v": 39.13
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:08:28Z"
+      "fetched_at": "2026-12-16T07:58:22Z"
     },
     "KTOS": {
-      "price": 32.59,
-      "changePct": 0.5554,
+      "price": 32.49,
+      "changePct": -0.3068,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -29908,16 +29984,20 @@
         {
           "d": "2026-12-14",
           "v": 32.59
+        },
+        {
+          "d": "2026-12-15",
+          "v": 32.49
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:08:43Z"
+      "fetched_at": "2026-12-16T07:58:37Z"
     },
     "AXON": {
-      "price": 392.09,
-      "changePct": -0.505,
+      "price": 391.94,
+      "changePct": -0.0383,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -30962,16 +31042,20 @@
         {
           "d": "2026-12-14",
           "v": 392.09
+        },
+        {
+          "d": "2026-12-15",
+          "v": 391.94
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:08:58Z"
+      "fetched_at": "2026-12-16T07:58:53Z"
     },
     "ITA": {
-      "price": 72.75,
-      "changePct": -0.8045,
+      "price": 71.21,
+      "changePct": -2.1168,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -32016,16 +32100,20 @@
         {
           "d": "2026-12-14",
           "v": 72.75
+        },
+        {
+          "d": "2026-12-15",
+          "v": 71.21
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:09:13Z"
+      "fetched_at": "2026-12-16T07:59:08Z"
     },
     "XAR": {
-      "price": 231.18,
-      "changePct": -0.4264,
+      "price": 226.98,
+      "changePct": -1.8168,
       "currency": "USD",
-      "latest_date": "2026-12-14",
+      "latest_date": "2026-12-15",
       "observations": [
         {
           "d": "2025-12-01",
@@ -33070,10 +33158,14 @@
         {
           "d": "2026-12-14",
           "v": 231.18
+        },
+        {
+          "d": "2026-12-15",
+          "v": 226.98
         }
       ],
       "source": "Massive/Polygon",
-      "fetched_at": "2026-12-15T13:09:29Z"
+      "fetched_at": "2026-12-16T07:59:23Z"
     }
   },
   "dashboard": {
@@ -33094,9 +33186,9 @@
         "label": "HY Credit Spread",
         "value": 348.0,
         "value_fmt": "348.0bps",
-        "delta": -29.0,
-        "delta_fmt": "-29.0bps",
-        "trend": "bullish",
+        "delta": 0.0,
+        "delta_fmt": "0.0bps",
+        "trend": "flat",
         "color": "green",
         "note": "ICE BofA US HY OAS"
       },
@@ -33116,9 +33208,9 @@
         "label": "10yr Breakeven",
         "value": 2.11,
         "value_fmt": "2.1%",
-        "delta": -0.04,
-        "delta_fmt": "-0.0%",
-        "trend": "bearish",
+        "delta": 0.0,
+        "delta_fmt": "0.0%",
+        "trend": "flat",
         "color": "green",
         "note": "Market inflation expectations"
       },
@@ -33127,9 +33219,9 @@
         "label": "Real Yield 10yr",
         "value": 2.95,
         "value_fmt": "3.0%",
-        "delta": 0.22,
-        "delta_fmt": "+0.2%",
-        "trend": "bearish",
+        "delta": 0.0,
+        "delta_fmt": "0.0%",
+        "trend": "flat",
         "color": "red",
         "note": "TIPS real yield"
       },
@@ -33149,21 +33241,21 @@
         "label": "SOXX Fwd P/E",
         "value": 46.0001,
         "value_fmt": "46.0x",
-        "delta": 2.1125,
-        "delta_fmt": "+2.1x",
-        "trend": "bullish",
+        "delta": 0.0,
+        "delta_fmt": "0.0x",
+        "trend": "flat",
         "color": "green",
         "note": "3yr avg: 59.0x"
       },
       {
         "id": "soxx_pcr",
         "label": "SOXX Put/Call",
-        "value": null,
-        "value_fmt": "\u2014",
+        "value": 1.6597,
+        "value_fmt": "1.7",
         "delta": null,
         "delta_fmt": "\u2014",
         "trend": "flat",
-        "color": "muted",
+        "color": "red",
         "note": ">1.2 fear | <0.6 complacency"
       }
     ],
@@ -33180,14 +33272,14 @@
       "HY spread 348bps \u2014 benign credit conditions. Risk appetite intact.",
       "SOXX breadth 4% below 200d MA \u2014 narrow rally. Concentration risk elevated.",
       "10yr real yield 2.95% \u2014 elevated. High-multiple semis facing valuation headwind.",
-      "Harvest window in -75d (Oct 2026). Begin de-risking plan if regime deteriorates."
+      "Harvest window in -76d (Oct 2026). Begin de-risking plan if regime deteriorates."
     ],
     "layer_sentiment": {
       "L1": {
         "name": "Semis & AI Silicon",
-        "signal": "neutral",
-        "score": 51.7857,
-        "key_metric": "\u2014",
+        "signal": "bearish",
+        "score": 34.5238,
+        "key_metric": "Breadth 4%, PCR 1.66",
         "assets": [
           "SOXX",
           "NVDA",
@@ -33259,6 +33351,6 @@
         ]
       }
     },
-    "computed_at": "2026-12-15T13:09:44Z"
+    "computed_at": "2026-12-16T07:59:38Z"
   }
 }
